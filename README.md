@@ -19,17 +19,20 @@ I enjoy building tools, dashboards, and models that help others make better deci
 Streamlit-based city guide exploring attractions, restaurants, and activities.  
 **Tech:** Python, Streamlit, Pandas  
 
-### Spotify Playlist Feature Analyzer
-Data analysis project exploring audio features using clustering + visualization.  
-**Tech:** Python, Scikit-Learn, Matplotlib  
+### Duck-Stack
 
-### Transfermarkt Player Valuation Study
-Exploratory analysis of 30k+ player records to understand market value trends.  
-**Tech:** Pandas, Seaborn, Linear Regression  
+A Python mini-library showcasing foundational data-structure implementations, including stacks, queues, and dynamic behavior for learning and demonstration.
+**Tech:** Python
 
-### Expected Batting Average (xBA) Model  
-Created predictive model using MLB Statcast data.  
-**Tech:** Python, Feature Engineering, Regression  
+### DIJA Dictionary Analyzer (C Project)
+
+Implements and benchmarks multiple dictionary data structures — arrays, linked lists, and hash tables — using real Dow Jones Industrial Average data to measure lookup performance.
+**Tech:** C (arrays, linked lists, hashing)
+
+### War Data Analysis
+
+Jupyter-based data analysis project exploring global conflicts, casualty patterns, trends over time, and historical comparisons using structured war datasets.
+**Tech:** Python, Pandas, Matplotlib  
 
 ---
 
